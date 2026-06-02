@@ -1,0 +1,23 @@
+.about {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.about h1 {
+  margin-bottom: 1.5rem;
+  color: #495e57;
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.about-content {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.about-content p {
+  margin-bottom: 1.25rem;
+}

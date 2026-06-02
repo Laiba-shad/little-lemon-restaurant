@@ -1,0 +1,91 @@
+.reservation {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.reservation h1,
+.reservation-loading h1 {
+  margin-bottom: 2rem;
+  color: #495e57;
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 3rem;
+  line-height: 1;
+  text-align: center;
+}
+
+.reservation-form {
+  padding: 2rem;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+  margin-bottom: 1.35rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: #333;
+  font-weight: 700;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  color: #333;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #495e57;
+  outline: none;
+}
+
+.form-group input.error,
+.form-group select.error {
+  border-color: #c0392b;
+}
+
+.error-message {
+  display: block;
+  margin-top: 0.3rem;
+  color: #c0392b;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.btn-submit {
+  width: 100%;
+  margin-top: 0.75rem;
+  font-size: 1.1rem;
+}
+
+.reservation-loading {
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+@media (max-width: 680px) {
+  .reservation-form {
+    padding: 1.25rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

@@ -1,0 +1,59 @@
+.home {
+  min-height: calc(100vh - 87px);
+  display: grid;
+  align-items: center;
+  padding: 4rem 1.5rem;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(39, 55, 49, 0.92), rgba(39, 55, 49, 0.64)),
+    radial-gradient(circle at 76% 36%, rgba(244, 206, 20, 0.55) 0 9rem, transparent 9.2rem),
+    linear-gradient(135deg, #495e57 0%, #34493e 52%, #1f2d28 100%);
+}
+
+.home-content {
+  width: min(100%, 720px);
+  margin: 0 auto;
+}
+
+.eyebrow {
+  margin-bottom: 0.75rem;
+  color: #f4ce14;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.home h1 {
+  margin-bottom: 0.4rem;
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: clamp(3.2rem, 12vw, 5.6rem);
+  line-height: 0.9;
+}
+
+.home-subtitle {
+  max-width: 600px;
+  margin-bottom: 1rem;
+  color: #f4ce14;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.home-description {
+  max-width: 600px;
+  margin-bottom: 2rem;
+  color: #f8f8f8;
+  font-size: 1.1rem;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+@media (max-width: 680px) {
+  .home {
+    min-height: auto;
+    padding: 4rem 1.25rem;
+  }
+}

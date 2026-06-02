@@ -1,0 +1,46 @@
+.menu {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.menu h1 {
+  margin-bottom: 2rem;
+  color: #495e57;
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 3rem;
+  text-align: center;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+.menu-item {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.menu-item h2 {
+  margin-bottom: 0.5rem;
+  color: #495e57;
+}
+
+.menu-description {
+  margin-bottom: 1rem;
+  color: #606060;
+}
+
+.menu-price {
+  margin-top: auto;
+  color: #b89100;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
